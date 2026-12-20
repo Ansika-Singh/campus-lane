@@ -1,0 +1,154 @@
+[
+  {
+    "id": "m-ann-1",
+    "eateryId": "e-annapurna",
+    "name": "Masala dosa",
+    "price": 80,
+    "veg": true,
+    "studentTier": false
+  },
+  {
+    "id": "m-ann-2",
+    "eateryId": "e-annapurna",
+    "name": "Idli-vada combo",
+    "price": 70,
+    "veg": true,
+    "studentTier": false
+  },
+  {
+    "id": "m-ann-3",
+    "eateryId": "e-annapurna",
+    "name": "Full meals",
+    "price": 120,
+    "veg": true,
+    "studentTier": true
+  },
+  {
+    "id": "m-bun-1",
+    "eateryId": "e-bunstop",
+    "name": "Veg puff",
+    "price": 25,
+    "veg": true,
+    "studentTier": false
+  },
+  {
+    "id": "m-bun-2",
+    "eateryId": "e-bunstop",
+    "name": "Sandwich",
+    "price": 70,
+    "veg": true,
+    "studentTier": false
+  },
+  {
+    "id": "m-bun-3",
+    "eateryId": "e-bunstop",
+    "name": "Cold coffee",
+    "price": 60,
+    "veg": true,
+    "studentTier": false
+  },
+  {
+    "id": "m-rol-1",
+    "eateryId": "e-rolljunction",
+    "name": "Paneer roll",
+    "price": 90,
+    "veg": true,
+    "studentTier": false
+  },
+  {
+    "id": "m-rol-2",
+    "eateryId": "e-rolljunction",
+    "name": "Egg roll",
+    "price": 80,
+    "veg": false,
+    "studentTier": false
+  },
+  {
+    "id": "m-rol-3",
+    "eateryId": "e-rolljunction",
+    "name": "Chicken roll",
+    "price": 120,
+    "veg": false,
+    "studentTier": true
+  },
+  {
+    "id": "m-bir-1",
+    "eateryId": "e-biryani",
+    "name": "Veg biryani",
+    "price": 130,
+    "veg": true,
+    "studentTier": true
+  },
+  {
+    "id": "m-bir-2",
+    "eateryId": "e-biryani",
+    "name": "Egg biryani",
+    "price": 140,
+    "veg": false,
+    "studentTier": true
+  },
+  {
+    "id": "m-bir-3",
+    "eateryId": "e-biryani",
+    "name": "Chicken biryani",
+    "price": 160,
+    "veg": false,
+    "studentTier": true
+  },
+  {
+    "id": "m-bir-4",
+    "eateryId": "e-biryani",
+    "name": "Chicken biryani family pack",
+    "price": 320,
+    "veg": false,
+    "studentTier": false
+  },
+  {
+    "id": "m-nth-1",
+    "eateryId": "e-norththali",
+    "name": "Rajma-chawal",
+    "price": 110,
+    "veg": true,
+    "studentTier": true
+  },
+  {
+    "id": "m-nth-2",
+    "eateryId": "e-norththali",
+    "name": "Mini thali",
+    "price": 140,
+    "veg": true,
+    "studentTier": true
+  },
+  {
+    "id": "m-nth-3",
+    "eateryId": "e-norththali",
+    "name": "Paneer butter masala with 2 roti",
+    "price": 180,
+    "veg": true,
+    "studentTier": true
+  },
+  {
+    "id": "m-noo-1",
+    "eateryId": "e-noodlebox",
+    "name": "Manchurian",
+    "price": 100,
+    "veg": true,
+    "studentTier": true
+  },
+  {
+    "id": "m-noo-2",
+    "eateryId": "e-noodlebox",
+    "name": "Veg hakka noodles",
+    "price": 110,
+    "veg": true,
+    "studentTier": true
+  },
+  {
+    "id": "m-noo-3",
+    "eateryId": "e-noodlebox",
+    "name": "Chicken fried rice",
+    "price": 150,
+    "veg": false,
+    "studentTier": true
+  }
+]

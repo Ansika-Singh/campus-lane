@@ -1,0 +1,74 @@
+[
+  {
+    "id": "e-annapurna",
+    "name": "Annapurna Tiffins",
+    "cuisine": "South Indian",
+    "veg": true,
+    "fssai": true,
+    "fssaiLicense": "21225009001104",
+    "studentRating": 4.6,
+    "distanceM": 280,
+    "offPeakSlot": "3:00–5:30 PM",
+    "source": "sample"
+  },
+  {
+    "id": "e-bunstop",
+    "name": "Bun Stop Bakery",
+    "cuisine": "Bakery & snacks",
+    "veg": true,
+    "fssai": true,
+    "fssaiLicense": "21225009001219",
+    "studentRating": 4.4,
+    "distanceM": 190,
+    "offPeakSlot": "4:00–6:00 PM",
+    "source": "sample"
+  },
+  {
+    "id": "e-rolljunction",
+    "name": "Roll Junction",
+    "cuisine": "Rolls",
+    "veg": false,
+    "fssai": true,
+    "fssaiLicense": "21225009001342",
+    "studentRating": 4.5,
+    "distanceM": 340,
+    "offPeakSlot": "3:30–6:00 PM",
+    "source": "sample"
+  },
+  {
+    "id": "e-biryani",
+    "name": "Biryani Corner",
+    "cuisine": "Biryani",
+    "veg": false,
+    "fssai": true,
+    "fssaiLicense": "21225009001488",
+    "studentRating": 4.7,
+    "distanceM": 420,
+    "offPeakSlot": "2:30–5:00 PM",
+    "source": "sample"
+  },
+  {
+    "id": "e-norththali",
+    "name": "North Thali House",
+    "cuisine": "North Indian",
+    "veg": true,
+    "fssai": true,
+    "fssaiLicense": "21225009001503",
+    "studentRating": 4.5,
+    "distanceM": 390,
+    "offPeakSlot": "2:30–5:30 PM",
+    "source": "sample"
+  },
+  {
+    "id": "e-noodlebox",
+    "name": "Noodle Box",
+    "cuisine": "Indo-Chinese",
+    "veg": false,
+    "fssai": true,
+    "fssaiLicense": "21225009001675",
+    "studentRating": 4.3,
+    "distanceM": 310,
+    "offPeakSlot": "3:30–6:00 PM",
+    "source": "sample"
+  }
+]

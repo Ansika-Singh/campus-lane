@@ -1,0 +1,155 @@
+[
+  {
+    "id": "w-2000",
+    "startsAt": "20:00",
+    "label": "8:00 PM",
+    "capacity": 6,
+    "initialCountdownSec": 480,
+    "status": "open",
+    "orders": []
+  },
+  {
+    "id": "w-2020",
+    "startsAt": "20:20",
+    "label": "8:20 PM",
+    "capacity": 6,
+    "initialCountdownSec": 1080,
+    "status": "open",
+    "orders": [
+      {
+        "id": "seed-1",
+        "studentName": "Aarav S.",
+        "windowId": "w-2020",
+        "code": "CL-214",
+        "items": [
+          {
+            "id": "m-bir-3",
+            "eateryId": "e-biryani",
+            "name": "Chicken biryani",
+            "price": 160,
+            "veg": false,
+            "studentTier": true
+          }
+        ]
+      },
+      {
+        "id": "seed-2",
+        "studentName": "Priya N.",
+        "windowId": "w-2020",
+        "code": "CL-219",
+        "items": [
+          {
+            "id": "m-nth-2",
+            "eateryId": "e-norththali",
+            "name": "Mini thali",
+            "price": 140,
+            "veg": true,
+            "studentTier": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w-2040",
+    "startsAt": "20:40",
+    "label": "8:40 PM",
+    "capacity": 6,
+    "initialCountdownSec": 2280,
+    "status": "open",
+    "orders": [
+      {
+        "id": "seed-3",
+        "studentName": "Karthik R.",
+        "windowId": "w-2040",
+        "code": "CL-302",
+        "items": [
+          {
+            "id": "m-noo-3",
+            "eateryId": "e-noodlebox",
+            "name": "Chicken fried rice",
+            "price": 150,
+            "veg": false,
+            "studentTier": true
+          }
+        ]
+      },
+      {
+        "id": "seed-4",
+        "studentName": "Sneha M.",
+        "windowId": "w-2040",
+        "code": "CL-305",
+        "items": [
+          {
+            "id": "m-ann-3",
+            "eateryId": "e-annapurna",
+            "name": "Full meals",
+            "price": 120,
+            "veg": true,
+            "studentTier": true
+          }
+        ]
+      },
+      {
+        "id": "seed-5",
+        "studentName": "Vikram P.",
+        "windowId": "w-2040",
+        "code": "CL-311",
+        "items": [
+          {
+            "id": "m-rol-3",
+            "eateryId": "e-rolljunction",
+            "name": "Chicken roll",
+            "price": 120,
+            "veg": false,
+            "studentTier": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w-2100",
+    "startsAt": "21:00",
+    "label": "9:00 PM",
+    "capacity": 6,
+    "initialCountdownSec": 3480,
+    "status": "open",
+    "orders": [
+      {
+        "id": "seed-6",
+        "studentName": "Ananya K.",
+        "windowId": "w-2100",
+        "code": "CL-408",
+        "items": [
+          {
+            "id": "m-nth-1",
+            "eateryId": "e-norththali",
+            "name": "Rajma-chawal",
+            "price": 110,
+            "veg": true,
+            "studentTier": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w-2120",
+    "startsAt": "21:20",
+    "label": "9:20 PM",
+    "capacity": 6,
+    "initialCountdownSec": 4680,
+    "status": "open",
+    "orders": []
+  },
+  {
+    "id": "w-2140",
+    "startsAt": "21:40",
+    "label": "9:40 PM",
+    "capacity": 6,
+    "initialCountdownSec": 5880,
+    "status": "open",
+    "orders": []
+  }
+]
